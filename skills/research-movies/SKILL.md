@@ -18,3 +18,7 @@ A longer title that returns no matches may use one bounded shorter-phrase lookup
 ## Release 1.5.9 video source handling
 
 Recent uploads use bounded parallel retrieval across the three verified channels. If a channel fails or times out, healthy-channel results can still be returned. Respect coverage_incomplete and each source_status; a partial result or unavailable feed does not establish absent coverage. Use articles separately for older site-indexed interviews and stored transcripts.
+
+## Independent industry reporting
+
+Use articles with short topic keywords for FlickDirect independent film-industry and theatrical-exhibition reporting. Base factual claims on the returned published sources. Article URLs are not movie-detail inputs.

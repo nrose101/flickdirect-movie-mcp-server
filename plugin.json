@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "flickdirect-connect",
-  "version": "1.5.9",
+  "version": "1.5.11",
   "description": "Search FlickDirect movie facts, entertainment reporting, interviews, podcasts and published provider links.",
   "author": {
     "name": "FlickDirect Inc",
@@ -25,7 +25,7 @@
         "category": "Entertainment",
         "capabilities": [
           "Search movie and television facts and country-specific dates and ratings",
-          "Find news, reviews, interviews and independent film-industry reporting",
+          "Find news, reviews, interviews, independent film-industry reporting",
           "Discover trivia, brief quote excerpts and source links",
           "Find podcasts and recent YouTube uploads",
           "Read published streaming and soundtrack destinations",

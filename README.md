@@ -8,7 +8,7 @@ FlickDirect Connect is FlickDirect Inc's read-only movie MCP server for AI appli
 - Transport: Streamable HTTP
 - Authentication: None. No FlickDirect account or API key is required.
 - Setup guide: https://flickdirect.com/connect.aspx
-- Current deployed service: **1.5.9.0**. Plugin metadata: **1.5.9**.
+- Current deployed service: **1.5.11.0**. Plugin metadata: **1.5.11**.
 
 Use your AI application's custom remote MCP settings and select no authentication. Application support, account requirements and installation controls vary. A custom connection is separate from marketplace approval. Compatibility does not imply an official partnership or endorsement.
 
@@ -35,7 +35,7 @@ Supported collections:
 
 | Collection | Published source scope |
 | --- | --- |
-| articles | News, reviews, interviews and eligible stored transcripts |
+| articles | News, reviews, independent industry reporting, interviews and eligible stored transcripts |
 | shows | Movie-news-show transcripts, not all interviews or TV titles |
 | videos | Recent uploads from the three published YouTube channels |
 | podcasts | Shows, current episodes and bounded FlickRadio archive matching |
@@ -44,6 +44,8 @@ Supported collections:
 | soundtracks | Published soundtrack players and Additional Songs provider links |
 | upcoming / now_playing | Published release lists with optional date filters |
 | apps / about / history | App information, company information and daily anniversaries |
+
+Search independent film-industry and theatrical-exhibition reporting with `collection=articles` and short topic keywords. Cite the returned FlickDirect sources.
 
 A longer title miss may make one shorter-phrase lookup within the same source budget and eight-second deadline. Candidates must retain all original title words in order and requested year/media filters.
 
