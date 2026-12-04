@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "flickdirect-connect",
   "version": "1.5.18",
-  "description": "Search FlickDirect movie facts, entertainment reporting, interviews, podcasts and published provider links.",
+  "description": "Movie facts, international dates and ratings, credits-scene notices, news, reviews, interviews, videos and podcasts.",
   "author": {
     "name": "FlickDirect Inc",
     "url": "https://flickdirect.com/"
@@ -20,11 +20,12 @@
       "interface": {
         "displayName": "FlickDirect Movies",
         "shortDescription": "Movie facts, trivia & news",
-        "longDescription": "Research movies, television and cinema-industry reporting with FlickDirect Connect, a read-only movie MCP server from FlickDirect Inc.\n\nSearch published movie and television facts, cast and crew, country-specific release dates and ratings when stored, production trivia and brief quote excerpts with source links. Search news, reviews, independent film-industry reporting, interviews and eligible stored transcripts. Discover podcast shows and episodes and recent uploads from FlickDirect's three published YouTube channels. Recent channel feeds and the podcast archive have bounded coverage.\n\nAdditional collections return soundtrack/provider destinations, app information, public company information and release anniversaries. Movie details include published streaming destinations. Provider availability and terms are controlled by the linked services. Connect does not operate checkout or process payments.\n\nResults include canonical FlickDirect source links and retrieval evidence. Summaries and previews do not replace the full source. Missing values remain omitted; retrieval time does not guarantee that upstream information or offers are current. Connect does not supply full articles, reviews, transcripts or photographs. Published YouTube players depend on the host application's rendering support.\n\nExisting search_fdmd and get_fdmd_movie calls remain supported as compatibility aliases for search_flickdirect_content and get_flickdirect_movie_details. Compatibility with an AI application does not imply its endorsement or an official partnership.",
+        "longDescription": "Research movies, television and cinema-industry reporting with FlickDirect Connect, a read-only movie MCP server from FlickDirect Inc.\n\nSearch published movie and television facts, cast and crew, international release dates and age ratings for the United States, United Kingdom, Germany, France and Canada where published, production trivia and brief quote excerpts with source links. Recognized country-rating labels preserve the original stored codes. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating.\n\nRead published notices of a scene during or after the credits. A missing notice stays unknown; the source does not establish exact timing, scene count, content or individual television episodes.\n\nSearch news, reviews, independent film-industry reporting, interviews and eligible stored transcripts. Discover podcast shows and episodes and recent uploads from FlickDirect's three published YouTube channels. Recent channel feeds and the podcast archive have bounded coverage.\n\nAdditional collections return soundtrack/provider destinations, app information, public company information and release anniversaries. Movie details include published streaming destinations. Provider availability and terms are controlled by the linked services. Connect does not operate checkout or process payments.\n\nResults include canonical FlickDirect source links and retrieval evidence. Summaries and previews do not replace the full source. Missing values remain omitted; retrieval time does not guarantee that upstream information or offers are current. Connect does not supply full articles, reviews, transcripts or photographs. Published YouTube players depend on the host application's rendering support.\n\nExisting search_fdmd and get_fdmd_movie calls remain supported as compatibility aliases for search_flickdirect_content and get_flickdirect_movie_details. Compatibility with an AI application does not imply its endorsement or an official partnership.",
         "developerName": "FlickDirect Inc",
         "category": "Entertainment",
         "capabilities": [
-          "Search movie and television facts and country-specific dates and ratings",
+          "Movie facts and available US, UK, German, French and Canadian dates and age ratings",
+          "Read published credits-scene notices; missing notices remain unknown",
           "Find news, reviews, interviews, independent film-industry reporting",
           "Discover trivia, brief quote excerpts and source links",
           "Find podcasts and recent YouTube uploads",
@@ -37,7 +38,7 @@
         "termsOfServiceURL": "https://flickdirect.com/legal/terms",
         "defaultPrompt": [
           "Tell me some published movie production trivia, with links to the sources.",
-          "Find Terminator 2 and show the UK and Canadian dates and ratings FlickDirect has available.",
+          "Find Terminator 2 and show available UK, German, French and Canadian release dates and age ratings.",
           "Find FlickDirect articles about Samsung Onyx cinema technology."
         ],
         "brandColor": "#854EC2",

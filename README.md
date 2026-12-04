@@ -15,7 +15,7 @@ Use your AI application's custom remote MCP settings and select no authenticatio
 ## Research coverage
 
 - Movie and television identity, cast, crew, published trivia and brief supplied quote excerpts, with canonical source links. Television uses Created By; all writing credits stay together under Writers.
-- Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted. Raw country-rating codes are preserved; recognized labels include a derived display name without claiming a newly verified issuer.
+- Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating. Raw country-rating codes are preserved; recognized labels include a derived display name without claiming a newly verified issuer.
 - Published during-or-after-credits notices for the exact title. A missing notice stays unknown; the source does not distinguish mid-credits from post-credits scenes or establish episode-specific scenes.
 - Site-wide news, written reviews, independent film-industry reporting, interviews and eligible stored transcript passages.
 - Recent public uploads from three FlickDirect YouTube channels. Healthy-channel results remain available when another channel feed times out, with incomplete coverage explicitly reported. These feeds are not complete channel archives; older site-indexed interviews/videos remain searchable through articles.
