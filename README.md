@@ -8,14 +8,15 @@ FlickDirect Connect is FlickDirect Inc's read-only movie MCP server for AI appli
 - Transport: Streamable HTTP
 - Authentication: None. No FlickDirect account or API key is required.
 - Setup guide: https://flickdirect.com/connect.aspx
-- Current deployed service: **1.5.17.0**. Plugin metadata: **1.5.17**.
+- Current deployed service: **1.5.18.0**. Plugin metadata: **1.5.18**.
 
 Use your AI application's custom remote MCP settings and select no authentication. Application support, account requirements and installation controls vary. A custom connection is separate from marketplace approval. Compatibility does not imply an official partnership or endorsement.
 
 ## Research coverage
 
 - Movie and television identity, cast, crew, published trivia and brief supplied quote excerpts, with canonical source links. Television uses Created By; all writing credits stay together under Writers.
-- Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted.
+- Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted. Raw country-rating codes are preserved; recognized labels include a derived display name without claiming a newly verified issuer.
+- Published during-or-after-credits notices for the exact title. A missing notice stays unknown; the source does not distinguish mid-credits from post-credits scenes or establish episode-specific scenes.
 - Site-wide news, written reviews, independent film-industry reporting, interviews and eligible stored transcript passages.
 - Recent public uploads from three FlickDirect YouTube channels. Healthy-channel results remain available when another channel feed times out, with incomplete coverage explicitly reported. These feeds are not complete channel archives; older site-indexed interviews/videos remain searchable through articles.
 - FlickDirect podcast shows and current episodes, plus bounded published FlickRadio archive discovery. Apple Podcasts links preserve supplied affiliate parameters. No audio download or transcription occurs.

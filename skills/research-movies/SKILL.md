@@ -28,3 +28,10 @@ Use collection=history for today's published movie/TV release-anniversary list. 
 ## Credit presentation
 
 For television use created_by (or the legacy creators alias) and label it Created By, never Directors. Do not substitute director credits when creator credits are missing. Keep all supplied writing credits together on one Writers line, including screenwriters, story writers, source-book authors and credited original-character writers.
+
+
+## Credits scenes and regional rating presentation
+
+Movie details can include credits_scene. Only reported_present supports a published during-or-after-credits scene; unknown never means no scene. Do not infer timing, scene count, content or individual TV episodes. Cite the canonical title overview.
+
+Preserve regional_information.content_rating exactly. Use rating_display when supplied; rating_system is a derived presentation convention, not newly verified certification evidence. Keep country labels, dates and omissions separate; never substitute US values or convert between film, TV and platform ratings. Canadian film coverage is British Columbia; do not infer a province or issuer from an ambiguous stored code alone.
