@@ -3,7 +3,7 @@
   "name": "com.flickdirect.connect/flickdirect-connect",
   "title": "FlickDirect Movie MCP Server",
   "description": "Movie facts, international dates/ratings, credits-scene notices, news, reviews, videos and podcasts.",
-  "version": "1.5.20",
+  "version": "1.5.21",
   "websiteUrl": "https://flickdirect.com/connect.aspx",
   "icons": [
     {
