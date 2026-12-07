@@ -1,0 +1,14 @@
+{
+  "name": "flickdirect-movies",
+  "version": "1.5.21",
+  "description": "FlickDirect Movies: published movie and TV facts, international dates and ratings, credits-scene notices, news, reviews, videos and podcasts.",
+  "mcpServers": {
+    "flickdirect": {
+      "httpUrl": "https://connect.flickdirect.com/mcp",
+      "includeTools": [
+        "search_flickdirect_content",
+        "get_flickdirect_movie_details"
+      ]
+    }
+  }
+}

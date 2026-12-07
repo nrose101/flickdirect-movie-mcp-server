@@ -80,3 +80,13 @@ Connect is FlickDirect's proprietary implementation of the open Model Context Pr
 - Privacy: https://flickdirect.com/legal/privacy
 - Terms: https://flickdirect.com/legal/terms
 - Partnership and licensing inquiries: connect@flickdirect.com, subject to agreement
+
+### Gemini CLI
+
+Gemini CLI users can install the FlickDirect Movies extension with:
+
+```sh
+gemini extensions install https://github.com/nrose101/flickdirect-movie-mcp-server
+```
+
+The extension connects to the existing public Streamable HTTP endpoint at https://connect.flickdirect.com/mcp and exposes the two read-only FlickDirect tools. No FlickDirect account or API key is required. See https://flickdirect.com/connect.aspx for movie coverage and source information.
