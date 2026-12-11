@@ -35,3 +35,10 @@ For television use created_by (or the legacy creators alias) and label it Create
 Movie details can include credits_scene. Only reported_present supports a published during-or-after-credits scene; unknown never means no scene. Do not infer timing, scene count, content or individual TV episodes. Cite the canonical title overview.
 
 Preserve regional_information.content_rating exactly. Use rating_display when supplied; rating_system is a derived presentation convention, not newly verified certification evidence. Keep country labels, dates and omissions separate; never substitute US values or convert between film, TV and platform ratings. Canadian film coverage is British Columbia; do not infer a province or issuer from an ambiguous stored code alone.
+
+
+## Catalog discovery and detail sections
+
+For title discovery combine genre, runtime_min or runtime_max, and country with an exact stored rating when requested. Include the person name in query and set credit_role to writer, creator, actor or director for a credit search. Missing runtime or rating cannot satisfy that filter. Do not convert ratings between countries.
+
+For a canonical title URL, use section=reviews for published bylines, formats, scores and separately published letter grades when returned. Do not infer a review verdict from its link or convert a numeric score into a separately published grade. Use section=series for stored membership ordered by release date and section=timeline for date-ordered published coverage linked to that exact title. Page is zero-based. Trivia may supply a complete published entry. Use source-supported facts and retain the source link.

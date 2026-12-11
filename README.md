@@ -8,11 +8,13 @@ FlickDirect Connect is FlickDirect Inc's read-only movie MCP server for AI appli
 - Transport: Streamable HTTP
 - Authentication: None. No FlickDirect account or API key is required.
 - Setup guide: https://flickdirect.com/connect.aspx
-- Current deployed service: **1.5.22.0**. Plugin metadata: **1.5.22**.
+- Current deployed service: **1.5.23.0**. Plugin metadata: **1.5.23**.
 
 Use your AI application's custom remote MCP settings and select no authentication. Application support, account requirements and installation controls vary. A custom connection is separate from marketplace approval. Compatibility does not imply an official partnership or endorsement.
 
 ## Research coverage
+
+Discover movies by runtime, genre and exact country rating, or search for a named writer or series creator. For a matched movie or TV title, request published review metadata, stored series membership in release order, or a dated timeline of linked coverage. Trivia discovery returns complete published entries with source links.
 
 - Movie and television identity, cast, crew, published trivia and brief supplied quote excerpts, with canonical source links. Television uses Created By; all writing credits stay together under Writers.
 - Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating. Raw country-rating codes are preserved; recognized labels include a derived display name without claiming a newly verified issuer.
@@ -27,8 +29,8 @@ Use your AI application's custom remote MCP settings and select no authenticatio
 
 The two advertised tools are:
 
-- `search_flickdirect_content`: omit `collection` for movie/TV title, actor or director lookup. Optional year and media filters distinguish similarly named works.
-- `get_flickdirect_movie_details`: read a returned canonical FlickDirect movie/TV URL. Article URLs are not movie-detail inputs. Optional `video_url` resolves one already-listed video; optional `fresh` requests upstream revalidation.
+- `search_flickdirect_content`: omit `collection` for movie/TV title, actor or director lookup. Optional year and media filters distinguish similarly named works. For catalog discovery, combine genre with runtime bounds and a country plus its exact rating code. Set `credit_role` to actor, director, writer or creator when the query names a credited person.
+- `get_flickdirect_movie_details`: read a returned canonical FlickDirect movie/TV URL. Article URLs are not movie-detail inputs. Optional `video_url` resolves one already-listed video; optional `fresh` requests upstream revalidation. Use `section=reviews`, `series` or `timeline` and optional zero-based `page` for published review metadata, title relationships or linked coverage. Preserve unknown fields and release-date ordering.
 
 Cached `search_fdmd` and `get_fdmd_movie` calls remain supported as compatibility aliases, using the same implementations, inputs, safety checks and request budgets. New naming does not require a different endpoint. Clients control refreshing cached tool descriptions, icons and installed package metadata.
 

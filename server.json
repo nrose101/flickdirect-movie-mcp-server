@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.flickdirect.connect/flickdirect-connect",
   "title": "FlickDirect Movie MCP Server",
-  "description": "Movie facts, international dates/ratings, credits-scene notices, news, reviews, videos and podcasts.",
-  "version": "1.5.22",
+  "description": "Movie facts, international dates/ratings, credits scenes, review details, news, videos and podcasts.",
+  "version": "1.5.23",
   "websiteUrl": "https://flickdirect.com/connect.aspx",
   "icons": [
     {

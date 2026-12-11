@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "flickdirect-connect",
-  "version": "1.5.22",
-  "description": "Movie facts, international dates and ratings, credits-scene notices, news, reviews, interviews, videos and podcasts.",
+  "version": "1.5.23",
+  "description": "Movie facts, international dates and ratings, credits-scene notices, news, review details, interviews, videos and podcasts.",
   "author": {
     "name": "FlickDirect Inc",
     "url": "https://flickdirect.com/"
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "FlickDirect Movies",
         "shortDescription": "Movie facts, trivia & news",
-        "longDescription": "Research movies, television and cinema-industry reporting with FlickDirect Connect, a read-only movie MCP server from FlickDirect Inc.\n\nSearch published movie and television facts, cast and crew, international release dates and age ratings for the United States, United Kingdom, Germany, France and Canada where published, production trivia and brief quote excerpts with source links. Recognized country-rating labels preserve the original stored codes. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating.\n\nRead published notices of a scene during or after the credits. A missing notice stays unknown; the source does not establish exact timing, scene count, content or individual television episodes.\n\nSearch news, reviews, independent film-industry reporting, interviews and eligible stored transcripts. Discover podcast shows and episodes and recent uploads from FlickDirect's three published YouTube channels. Recent channel feeds and the podcast archive have bounded coverage.\n\nAdditional collections return soundtrack/provider destinations, app information, public company information and release anniversaries. Movie details include published streaming destinations. Provider availability and terms are controlled by the linked services. Connect does not operate checkout or process payments.\n\nResults include canonical FlickDirect source links and retrieval evidence. Summaries and previews do not replace the full source. Missing values remain omitted; retrieval time does not guarantee that upstream information or offers are current. Connect does not supply full articles, reviews, transcripts or photographs. Published YouTube players depend on the host application's rendering support.\n\nExisting search_fdmd and get_fdmd_movie calls remain supported as compatibility aliases for search_flickdirect_content and get_flickdirect_movie_details. Compatibility with an AI application does not imply its endorsement or an official partnership.",
+        "longDescription": "Research movies, television and cinema-industry reporting with FlickDirect Connect, a read-only movie MCP server from FlickDirect Inc.\n\nSearch published movie and television facts, cast and crew, international release dates and age ratings for the United States, United Kingdom, Germany, France and Canada where published, production trivia and brief quote excerpts with source links. Recognized country-rating labels preserve the original stored codes. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating.\n\nDiscover movies by runtime, genre and exact country rating, or search for a named writer or series creator. For a matched movie or TV title, request published review metadata, stored series membership in release order, or a dated timeline of linked coverage. Trivia discovery returns complete published entries with source links.\n\nRead published notices of a scene during or after the credits. A missing notice stays unknown; the source does not establish exact timing, scene count, content or individual television episodes.\n\nSearch news, reviews, independent film-industry reporting, interviews and eligible stored transcripts. Discover podcast shows and episodes and recent uploads from FlickDirect's three published YouTube channels. Recent channel feeds and the podcast archive have bounded coverage.\n\nAdditional collections return soundtrack/provider destinations, app information, public company information and release anniversaries. Movie details include published streaming destinations. Provider availability and terms are controlled by the linked services. Connect does not operate checkout or process payments.\n\nResults include canonical FlickDirect source links and retrieval evidence. Summaries and previews do not replace the full source. Missing values remain omitted; retrieval time does not guarantee that upstream information or offers are current. Connect does not supply full articles, reviews, transcripts or photographs. Published YouTube players depend on the host application's rendering support.\n\nExisting search_fdmd and get_fdmd_movie calls remain supported as compatibility aliases for search_flickdirect_content and get_flickdirect_movie_details. Compatibility with an AI application does not imply its endorsement or an official partnership.",
         "developerName": "FlickDirect Inc",
         "category": "Entertainment",
         "capabilities": [
@@ -30,6 +30,8 @@
           "Discover trivia, brief quote excerpts and source links",
           "Find podcasts and recent YouTube uploads",
           "Read published streaming and soundtrack destinations",
+          "Discover titles by runtime, genre, country rating and writer or creator",
+          "Read review metadata, release-ordered series and linked coverage timelines",
           "Read public company and app information"
         ],
         "websiteURL": "https://flickdirect.com/connect.aspx",
