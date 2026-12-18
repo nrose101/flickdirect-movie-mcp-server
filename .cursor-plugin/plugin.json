@@ -1,9 +1,9 @@
 {
   "name": "flickdirect-connect",
-  "version": "1.5.23",
+  "version": "1.5.25",
   "description": "Movie facts, international dates and ratings, credits-scene notices, news, review details, interviews, videos and podcasts.",
   "author": {
-    "name": "FlickDirect Inc",
+    "name": "FlickDirect, Inc.",
     "url": "https://flickdirect.com/"
   },
   "homepage": "https://flickdirect.com/connect.aspx",

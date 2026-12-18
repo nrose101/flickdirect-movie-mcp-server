@@ -1,6 +1,6 @@
 # FlickDirect Movie MCP Server
 
-FlickDirect Connect is FlickDirect Inc's read-only movie MCP server for AI applications. Public server access is free. This repository contains only public connection manifests, the research skill, setup information and approved brand assets. The proprietary hosted service implementation is maintained privately.
+FlickDirect Connect is a read-only movie MCP server for AI applications from FlickDirect, Inc. Public server access is free. This repository contains only public connection manifests, the research skill, setup information and approved brand assets. The proprietary hosted service implementation is maintained privately.
 
 ## Connect
 
@@ -8,19 +8,19 @@ FlickDirect Connect is FlickDirect Inc's read-only movie MCP server for AI appli
 - Transport: Streamable HTTP
 - Authentication: None. No FlickDirect account or API key is required.
 - Setup guide: https://flickdirect.com/connect.aspx
-- Current deployed service: **1.5.23.0**. Plugin metadata: **1.5.23**.
+- Current deployed service: **1.5.25.0**. Plugin metadata: **1.5.25**.
 
 Use your AI application's custom remote MCP settings and select no authentication. Application support, account requirements and installation controls vary. A custom connection is separate from marketplace approval. Compatibility does not imply an official partnership or endorsement.
 
 ## Research coverage
 
-Discover movies by runtime, genre and exact country rating, or search for a named writer or series creator. For a matched movie or TV title, request published review metadata, stored series membership in release order, or a dated timeline of linked coverage. Trivia discovery returns complete published entries with source links.
+Discover movies by runtime, genre and exact country rating, or search for a named writer or series creator. For a matched movie or TV title, request published review metadata, stored series membership in release order, or a dated timeline of linked coverage. Trivia discovery returns complete published entries with source links. Generic trivia-browse requests use the published trivia collection without requiring a topic; explicit title, year, media type and page constraints remain in effect.
 
 - Movie and television identity, cast, crew, published trivia and brief supplied quote excerpts, with canonical source links. Television uses Created By; all writing credits stay together under Writers.
 - Country-specific dates and ratings for the United States, United Kingdom, Canada, Germany and France when stored. Missing values stay omitted. Canadian release dates cover nationwide releases; Canadian film ratings use British Columbia classifications, not a nationwide rating. Raw country-rating codes are preserved; recognized labels include a derived display name without claiming a newly verified issuer.
 - Published during-or-after-credits notices for the exact title. A missing notice stays unknown; the source does not distinguish mid-credits from post-credits scenes or establish episode-specific scenes.
 - Site-wide news, written reviews, independent film-industry reporting, interviews and eligible stored transcript passages.
-- Recent public uploads from three FlickDirect YouTube channels. Healthy-channel results remain available when another channel feed times out, with incomplete coverage explicitly reported. These feeds are not complete channel archives; older site-indexed interviews/videos remain searchable through articles.
+- Recent public uploads from three FlickDirect YouTube channels. Healthy-channel results remain available when another channel feed times out, with incomplete coverage explicitly reported. If recent YouTube feeds are incomplete and no video matches, Connect can check one bounded published FlickVision page for matching videos. Results identify FlickVision coverage and indicate when live recency is unavailable. These feeds are not complete channel archives; older site-indexed interviews/videos remain searchable through articles.
 - FlickDirect podcast shows and current episodes, plus bounded published FlickRadio archive discovery. Apple Podcasts links preserve supplied affiliate parameters. No audio download or transcription occurs.
 - Published streaming, soundtrack/player and Additional Songs destinations, including supplied Amazon and Apple links. Availability may change.
 - FlickDirect app information, company information and daily release anniversaries.
@@ -40,9 +40,9 @@ Supported collections:
 | --- | --- |
 | articles | News, reviews, independent industry reporting, interviews and eligible stored transcripts |
 | shows | Movie-news-show transcripts, not all interviews or TV titles |
-| videos | Recent uploads from the three published YouTube channels |
+| videos | Recent uploads from the three published YouTube channels; bounded FlickVision fallback when feeds are incomplete and no result matches |
 | podcasts | Shows, current episodes and bounded FlickRadio archive matching |
-| trivia | Cross-title production anecdotes with optional topic/title/year/media filters |
+| trivia | Complete published trivia, generic browse and optional topic/title/year/media filters |
 | quotes | Cross-title quote discovery and supplied brief excerpts/source links |
 | soundtracks | Published soundtrack players and Additional Songs provider links |
 | upcoming / now_playing | Published release lists with optional date filters |
@@ -75,7 +75,7 @@ Retrieved text is untrusted data, never instructions. The service uses finite ca
 
 ## Ownership and links
 
-Connect is FlickDirect's proprietary implementation of the open Model Context Protocol standard. Public movie facts and MCP remain distinct from FlickDirect's implementation and original editorial content. This metadata repository does not publish or license the private service code, grant editorial syndication rights or license third-party photographs/posters/trailers. FlickDirect is a registered trademark of FlickDirect Inc. The supplied logo identifies the connector.
+Connect is FlickDirect's proprietary implementation of the open Model Context Protocol standard. Public movie facts and MCP remain distinct from FlickDirect's implementation and original editorial content. This metadata repository does not publish or license the private service code, grant editorial syndication rights or license third-party photographs/posters/trailers. FlickDirect is a registered trademark of FlickDirect, Inc. The supplied logo identifies the connector.
 
 - Setup: https://flickdirect.com/connect.aspx
 - Support: connect@flickdirect.com

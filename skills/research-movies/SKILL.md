@@ -13,9 +13,9 @@ Do not reproduce full articles, reviews, transcripts or scripts, invent roles or
 
 A longer title that returns no matches may use one bounded shorter-phrase lookup. Returned candidates must retain all original title words in order and the requested year/media constraints. No invented title or identity association is allowed.
 
-## Release 1.5.9 video source handling
+## Video source handling
 
-Recent uploads use bounded parallel retrieval across the three verified channels. If a channel fails or times out, healthy-channel results can still be returned. Respect coverage_incomplete and each source_status; a partial result or unavailable feed does not establish absent coverage. Use articles separately for older site-indexed interviews and stored transcripts.
+Recent uploads use bounded parallel retrieval across the three verified channels. If a channel fails or times out, healthy-channel results can still be returned. Respect coverage_incomplete and each source_status; a partial result or unavailable feed does not establish absent coverage. If recent YouTube feeds are incomplete and no video matches, Connect can check one bounded published FlickVision page for matching videos. Results identify FlickVision coverage and indicate when live recency is unavailable. Cite the returned exact FlickVision and YouTube watch URLs when supplied. Do not equate saved coverage with a complete or current YouTube feed. Use articles separately for older site-indexed interviews and stored transcripts.
 
 ## Independent industry reporting
 
@@ -41,4 +41,4 @@ Preserve regional_information.content_rating exactly. Use rating_display when su
 
 For title discovery combine genre, runtime_min or runtime_max, and country with an exact stored rating when requested. Include the person name in query and set credit_role to writer, creator, actor or director for a credit search. Missing runtime or rating cannot satisfy that filter. Do not convert ratings between countries.
 
-For a canonical title URL, use section=reviews for published bylines, formats, scores and separately published letter grades when returned. Do not infer a review verdict from its link or convert a numeric score into a separately published grade. Use section=series for stored membership ordered by release date and section=timeline for date-ordered published coverage linked to that exact title. Page is zero-based. Trivia may supply a complete published entry. Use source-supported facts and retain the source link.
+For a canonical title URL, use section=reviews for published bylines, formats, scores and separately published letter grades when returned. Do not infer a review verdict from its link or convert a numeric score into a separately published grade. Use section=series for stored membership ordered by release date and section=timeline for date-ordered published coverage linked to that exact title. Page is zero-based. Trivia may supply a complete published entry. For broad requests omit the topic query; the connector also recognizes generic trivia-browse phrases. Explicit title, year, media and page constraints remain required. Use actual topic words for targeted trivia. Use source-supported facts and retain the source link.
