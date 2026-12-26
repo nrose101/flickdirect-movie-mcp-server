@@ -1,7 +1,7 @@
 {
   "name": "flickdirect-movies",
-  "version": "1.5.25",
-  "description": "FlickDirect Movies: published movie and TV facts, international dates and ratings, credits-scene notices, trivia, news, review details, videos and podcasts.",
+  "version": "1.5.27",
+  "description": "Movie and TV facts, release dates, ratings, trivia, reviews, videos, podcasts and Flick After Dark double features.",
   "mcpServers": {
     "flickdirect": {
       "httpUrl": "https://connect.flickdirect.com/mcp",

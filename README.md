@@ -8,9 +8,15 @@ FlickDirect Connect is a read-only movie MCP server for AI applications from Fli
 - Transport: Streamable HTTP
 - Authentication: None. No FlickDirect account or API key is required.
 - Setup guide: https://flickdirect.com/connect.aspx
-- Current deployed service: **1.5.25.0**. Plugin metadata: **1.5.25**.
+- Current deployed service: **1.5.27.0**. Plugin metadata: **1.5.27**.
 
 Use your AI application's custom remote MCP settings and select no authentication. Application support, account requirements and installation controls vary. A custom connection is separate from marketplace approval. Compatibility does not imply an official partnership or endorsement.
+
+## What changed in 1.5.27
+
+Browse Flick After Dark double features, archived lineups, staff picks and Cult Vault film guides. Search upcoming and now-playing lists by title and date range. Title searches recognize a missing leading article, and article searches favor exact phrases and check sequel numbers.
+
+Try asking “What are tonight’s Flick After Dark double features?” or “Find The Terminator from 1984 and show the other matches.” [Read the release notes](https://flickdirect.com/connect-updates.aspx#release-1-5-27).
 
 ## Research coverage
 
@@ -45,9 +51,15 @@ Supported collections:
 | trivia | Complete published trivia, generic browse and optional topic/title/year/media filters |
 | quotes | Cross-title quote discovery and supplied brief excerpts/source links |
 | soundtracks | Published soundtrack players and Additional Songs provider links |
-| upcoming / now_playing | Published release lists with optional date filters |
+| upcoming / now_playing | Published lists filtered by title, year, media type and inclusive release dates before paging |
+| after_dark | Published double features, archive, staff picks, Cult Vault film guides, news, reviews, trailers and videos |
+| cult | Cult films with optional structured movie filters and links to their viewing guides |
 | apps / about | App information and company information |
 | history | Today's release anniversaries, with optional case-insensitive title substring, original release year and media-type filters |
+
+Use collection=after_dark with section=tonight for the published pairings in order, archive with a date (YYYY-MM-DD) or keywords for earlier nights, staff_picks for staff favorites, and films for Cult Vault guides. Other sections include overview, about, reviews, trailers, videos and news. Cite the supplied Flick After Dark guide for U.S. viewing options and the original link for coverage. Never infer pairings from the order of search results. For structured cult film filters, use collection=cult. Only a returned FlickDirect movie or TV URL can be used for details.
+
+For upcoming and now_playing, use query or title with optional inclusive release_from and release_to dates. Start at page 0 and advance only when has_more is true. Up to 100 published list entries are checked. A missing entry leaves the release unconfirmed. Respect retry_after_seconds on busy responses.
 
 Search independent film-industry and theatrical-exhibition reporting with `collection=articles` and short topic keywords. Cite the returned FlickDirect sources.
 

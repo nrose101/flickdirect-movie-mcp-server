@@ -1,7 +1,7 @@
 {
   "name": "flickdirect-connect",
-  "version": "1.5.25",
-  "description": "Movie facts, international dates and ratings, credits-scene notices, news, review details, interviews, videos and podcasts.",
+  "version": "1.5.27",
+  "description": "Movie and TV facts, release dates, ratings, trivia, reviews, videos, podcasts and Flick After Dark double features.",
   "author": {
     "name": "FlickDirect, Inc.",
     "url": "https://flickdirect.com/"
